@@ -9,6 +9,8 @@ If you wish to contribute, here are the following pages of the wiki you should r
 
 **[Guidelines and Rules](https://github.com/homework-helpers-discord/.github/wiki/Guidelines-and-Rules)**
 
+**[GitHub Tutorial and Etiquette](https://github.com/homework-helpers-discord/.github/wiki/Github-Tutorial-and-Etiquette)**
+
 **[Latex Guidelines](https://github.com/homework-helpers-discord/.github/wiki/Latex-Guidelines)**
 
 **[Topic and Lesson Design](https://github.com/homework-helpers-discord/.github/wiki/Topic-and-Lesson-Design)**
